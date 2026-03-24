@@ -1,0 +1,9 @@
+{
+  "dataset": "qiaojin/PubMedQA",
+  "splits": {
+    "train": {
+      "processed": 211269,
+      "shards": 3
+    }
+  }
+}
